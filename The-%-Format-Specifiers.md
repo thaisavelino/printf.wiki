@@ -33,15 +33,15 @@ flag width.precision
 
 #### flag meaning
 
-* **- **left justify
+* **-** left justify
 
-* **+ **always display sign
+* **+** always display sign
 
 * **space** display space _if there is no sign_
 
-* **0 **pad with leading zeros
+* **0** pad with leading zeros
 
-* **# **use alternate form of specifier
+* **#** use alternate form of specifier
 
 #### width
  specifies the number of characters used in total to display the value
