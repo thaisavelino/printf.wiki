@@ -29,7 +29,7 @@ _**Notice **_ that there is no distinction between a **four-byte float** and an
 
 ## Formatting Your Output
 
-### flag width.precision
+flag width.precision
 
 #### flag meaning
 
@@ -42,3 +42,10 @@ _**Notice **_ that there is no distinction between a **four-byte float** and an
 * **0 **pad with leading zeros
 
 * **# **use alternate form of specifier
+
+#### width
+ specifies the number of characters used in total to display the value
+
+#### precision
+ indicates the number of characters used after the decimal point.
+
