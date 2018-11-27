@@ -15,5 +15,6 @@ Usual variable type Display
 **’l’** in front of a specifier to mean a long form of the variable typ
 **’h’** to indicate a short form 
 **Combining**
-%ld means a long integer variable (usually four bytes) and %hd means short int. 
-Notice that there is no distinction between a four-byte float and an eight-byte double. The reason is that a float is automatically converted to a double precision value when passed to printf - so the two can be treated in the same way. (In pre-ANSI all floats were converted to double when passed to a function but this is no longer true.) The only real problem that this poses is how to print the value of a pointer? The answer is that you can use %x to see the address in hex or %o to see the address in octal. Notice that the value printed is the segment offset and not the absolute address - to understand what we am going on about you need to know something about the structure of your processor.
+**%ld** means a long integer variable (usually four bytes) and 
+**%hd** means short int. 
+_**Notice **_ that there is no distinction between a **four-byte float** and an **eight-byte double**. The reason is that a float is automatically converted to a double precision value when passed to printf - so the two can be treated in the same way. (In pre-ANSI all floats were converted to double when passed to a function but this is no longer true.) The only real problem that this poses is how to print the value of a pointer? The answer is that you can use %x to see the address in hex or %o to see the address in octal. Notice that the value printed is the segment offset and not the absolute address - to understand what we am going on about you need to know something about the structure of your processor.
