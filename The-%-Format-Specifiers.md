@@ -26,3 +26,19 @@ _**Notice **_ that there is no distinction between a **four-byte float** and an
 
 
 ***
+
+## Formatting Your Output
+
+### flag width.precision
+
+#### flag meaning
+
+**- **left justify
+
+**+ **always display sign
+
+**space** display space _if there is no sign_
+
+**0 **pad with leading zeros
+
+**# **use alternate form of specifier
