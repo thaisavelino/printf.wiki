@@ -44,7 +44,8 @@ flag width.precision
 * **#** use alternate form of specifier
 
 #### width
- specifies the number of characters used in total to display the value
+ specifies the number of characters used in total to display the value.
+ note: It means the **smallest space** that will be used to display the value.
 
 #### precision
  indicates the number of characters used after the decimal point.
