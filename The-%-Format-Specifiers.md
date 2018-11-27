@@ -12,7 +12,7 @@ Usual variable type Display
 * **%x** (%X) int unsigned hex value (to see the address in hex)
 * **%o** int unsigned octal value (to see the address in octal)
 
-***
+.
 
 * **’l’** in front of a specifier to mean a long form of the variable typ
 * **’h’** to indicate a short form 
