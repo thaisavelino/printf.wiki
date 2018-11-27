@@ -14,7 +14,7 @@ Usual variable type Display
 
 .
 
-* **’l’** in front of a specifier to mean a long form of the variable typ
+* **’l’** in front of a specifier to mean a long form of the variable type
 * **’h’** to indicate a short form 
 
 **Combining**
